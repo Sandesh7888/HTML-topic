@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HW1</title>
+    <script src="https://kit.fontawesome.com/0e8fa33468.js" crossorigin="anonymous"></script>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+            
+        }
+        #container{
+            width: 80%;
+            height: 80vh;
+            background: #313e51;
+            margin: auto;
+            margin-top: 70px;
+        }
+        #box{
+            width: 100%;
+            height: 100%;
+            /* background: #a39cac; */
+            display: flex;
+        }
+        #content1{
+            width: 50%;
+            height: 100%;
+            /* background: #241eed; */
+            color: white;
+            text-align: center;
+            
+        }
+        #content2{
+            width: 50%;
+            height: 100%;
+            /* background: #211a42; */
+            padding-top: 130px;
+            display: flex;
+            flex-direction: column;
+            padding-left: 30px;
+            justify-content: space-evenly;
+        }
+        .item{
+            height: 15%;
+            width: 70%;
+            background: #3c4d67;
+            color: white;
+            border-radius: 15px;
+            display: flex;
+            
+            
+        }
+        .icon{
+            margin-left: 10px;
+            width: 50px;
+            height: 50px;
+            background: #000;
+            margin-top: 8px;
+            font-size: 30px;
+            border-radius: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="box">
+            <div id="content1">
+                <h2 style="margin-top: 150px;margin-right: 30px; font-size: 50px; font-weight: 100;">Welcome to the </h2>
+                <h1 style="font-size: 50px;">Frontend Quiz!</h1><br>
+                <p style="margin-right: 150px;">Pick a subject to get started.</p>
+            </div>
+            <div id="content2">
+                <div class="item">
+                    <div class="icon " style="background: #f3b773">
+                        <i style="margin-top: 9px; margin-left: 5.8px; ; color: orangered;" class="fa-solid fa-code"></i> 
+                    </div>
+                    <h3 style="margin: 20px; font-size: 30px;">HTML</h3>
+                </div>
+                <div class="item">
+                    <div class="icon" style="background: #98f4d8">
+                        <i style="margin-top: 10px; margin-left: 12px; ; color: rgb(0, 255, 179);" class="fa-brands fa-css3-alt"></i> 
+                    </div>
+                    <h3 style="margin: 20px; font-size: 30px;">CSS</h3>
+                </div>
+                <div class="item">
+                    <div class="icon" style="background: #90a7f3">
+                        <i style="margin-top: 9px; margin-left: 12px; ; color: rgb(51, 0, 255);" class="fa-brands fa-square-js"></i>
+                    </div>
+                    <h3 style="margin: 20px; font-size: 30px;">JavaScript</h3>
+                </div>
+                <div class="item">
+                    <div class="icon" style="background: #ed97fb">
+                        <i style="margin-top: 9px; margin-left: 12px; ; color: rgb(200, 0, 255);" class="fa-solid fa-font"></i>
+                    </div>
+                    <h3 style="margin: 20px; font-size: 30px;">Accessibility</h3>
+                </div>
+            </div>
+
+        </div>
+        
+    </div>
+
+    
+</body>
+</html>

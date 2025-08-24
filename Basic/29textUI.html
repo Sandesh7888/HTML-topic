@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/0e8fa33468.js"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      * {
+        box-sizing: border-box;
+        
+      }
+      body{
+        background-color: rgb(218, 233, 247);
+      }
+
+      .container {
+        width: 50%;
+        background-color: #fff;
+        height: 95vh;
+        border-radius: 5px;
+        display: flex;
+        margin: auto;
+      }
+      .box1 {
+        background-image: url(../Assets/image-product-desktop.jpg);
+        width: 50%;
+        height: 100%;
+        background-size: cover;
+        border-radius: 5px;
+      }
+      .box2 {
+        padding: 38px;
+      }
+      h5{
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        font-size: 16px;
+        letter-spacing: 10px;
+      }
+      h1 {
+        font-family: Fraunces;
+        font-size: 40px;
+      }
+      p{
+        font-size: larger;
+        font-weight: 400;
+        font-family: Montserrat;
+        margin-bottom: 40px;
+        margin-top: 40px;
+        line-height: 30px;
+      }
+      b{
+        font-family: Fraunces;
+        font-size: 45px;
+        color: hsl(158, 36%, 37%);
+        
+      }
+      s{
+        padding-bottom: 20px;
+      }
+      button{
+        width: 100%;
+        height: 60px;
+        margin-top: 40px;
+        border-radius: 8px;
+        border: 1px solid hsl(158, 42%, 18%);
+        background-color: hsl(158, 42%, 18%);
+        color: white;
+        font-size: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <section>
+      <div class="container">
+        <div class="box1"></div>
+        <div class="box2">
+          <h5>PERFUME</h5>
+          <h1>
+            Gabrielle <br />
+            Essence Eau <br />
+            De Parfum
+          </h1>
+
+          <p>
+            A floral, Solar and voluptuous <br />
+            interpre tation composed by <br />
+            Olivier Polge, Perfumer-Creator <br />
+            for the house of CHANEL
+          </p>
+
+          <b>$149.99 </b> <s>$169.99</s><br>
+
+          <button><i  style="margin-right: 5px;" class="fa-solid fa-cart-shopping"></i>  Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+  
+  </body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form</title>
+  </head>
+  <body>
+    <form action="" method="get">
+      <fieldset>
+        <legend>Information</legend>
+
+        <!-- text -->
+        <label for="username">Name :</label>
+        <input
+          type="text"
+          placeholder="enter name"
+          required
+          id="username"
+          name="name"
+          maxlength="5"
+          minlength="2"
+        />
+        <br /><br />
+
+        <label for="company">Company Name :</label>
+        <input
+          type="text"
+          required
+          id="company"
+          placeholder="company name"
+          value="QSPIDER"
+          readonly
+          name="company"
+        />
+        <br /><br />
+
+        <label for="email">Email :</label>
+        <input type="email" placeholder="enter email" name="a" /> <br /><br />
+
+        <!-- password -->
+        <label for="pwd">Password :</label>
+        <input type="password" name="password" id="pwd" pattern="[A-Za-z0-9@]{3,5}"/> <br /><br />
+
+        <!-- radio button -->
+        <label for="">Gender :</label>
+        <input type="radio" name="gender" id="male" value="Male" />
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="female" value="Female" />
+        <label for="female">Female</label>
+        <input type="radio" name="gender" id="other" disabled value="Other" />
+        <label for="other">Other</label> <br /><br />
+
+        <!-- checkbox -->
+        <label for="Skills">Skills :</label>
+        <input type="checkbox" name="Skills" id="HTML" checked value="HTML" />
+        <label for="HTML">HTML</label>
+        <input type="checkbox" name="Skills" id="CSS" value="CSS" />
+        <label for="CSS">CSS</label>
+        <input type="checkbox" name="Skills" id="JS" value="JS" />
+        <label for="JS">JS</label> <br /><br />
+
+        <!-- dropdown -->
+        <label for="qualification">Qualification :</label>
+        <select name="qualification" id="qualification">
+          <optgroup label="B.Tech">
+            <option value="mech">Mechanical</option>
+            <option value="civil">Civil</option>
+            <option value="it">IT</option>
+            <option value="cs">CS</option>
+          </optgroup>
+          <optgroup label="B.Sc">
+            <option value="math">Mathematic</option>
+            <option value="Physic">Physic</option>
+            <option value="bio">Biology</option>
+          </optgroup>
+        </select>
+        <br /><br />
+
+        <!-- date -->
+        <label for="daye">DOJ :</label>
+        <input
+          type="date"
+          name="date"
+          id="date"
+          max="2025-02-20"
+          min="2025-02-12"
+        />
+        <br /><br />
+
+        <!-- textarea -->
+        <label for="add">Address</label>
+        <textarea name="" id="add" cols="20" rows="3"></textarea> <br /><br />
+
+        <!-- file -->
+        <label for="file">File</label>
+        <input type="file" id="file" /> <br /><br />
+
+        <!-- range -->
+        <label for="range">Experiance</label>
+        <input type="range" name="exp" id="range" max="20" min="10" step="5" />
+        <br /><br />
+
+        <!-- submit -->
+        <input type="submit" />
+        <input type="reset" name="" id="" />
+      </fieldset>
+    </form>
+  </body>
+</html>

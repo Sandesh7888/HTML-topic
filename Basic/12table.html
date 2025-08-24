@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table</title>
+</head>
+<body>
+    <table  border="2px" cellpadding="10px" cellspacing="3px"  style="text-align: center;">
+        <tr >
+            <td>EMP ID</td>
+            <td>E Name</td>
+            <td>Salary</td>
+            <td rowspan="4">WEBTECH</td>
+        </tr>
+        <tr>
+            <td>101</td>
+            <td>Ajay</td>
+            <td rowspan="2">30K</td>
+        </tr>
+        <tr>
+            <td>102</td>
+            <td>Sandesh</td>
+        </tr>
+        <tr>
+            <td colspan="3">frontend</td>
+        </tr>
+    </table>
+    <hr>
+    <table  border="2px" cellpadding="10px" cellspacing="3px"  >
+        <thead>
+            <tr >
+                <th>EMP ID</th>
+                <th>EName</th>
+                <th>Salary</th>
+                <th rowspan="4">WEBTECH</th>
+            </tr>
+        </thead>
+       <tbody>
+            <tr>
+                <td>101</td>
+                <td>Ajay</td>
+                <td rowspan="2">30K</td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>Sandesh</td>
+            </tr>
+
+       </tbody>
+       <tfoot>
+            <tr>
+                <td colspan="3">frontend</td>
+            </tr>
+       </tfoot>
+    </table>
+    
+</body>
+</html>

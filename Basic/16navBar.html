@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>navbar</title>
+    <style>
+        *{
+            margin: 0;
+            padding:0;
+
+        }
+
+        a{
+            text-decoration: none;
+            color: aliceblue;
+
+        }
+
+        #container{
+            font-size: 24px;
+            height: 100px;
+            width: 100%;
+            background-color: #eb8c8c;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+        #content1{
+            height: 800px;
+            background-color: rgb(255, 0, 0);
+
+        }
+        #content2{
+            height: 800px;
+            background-color: rgb(166, 255, 0);
+            
+        }
+        #content3{
+            height: 800px;
+            background-color: aqua;
+            
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div class="boxs"><a href="">Home</a></div>
+        <div class="boxs"><a href="">Login</a></div>
+        <div class="boxs"><a href="">About  Us</a></div>
+        <div class="boxs"><a href="">Contact</a></div>
+        <div class="boxs"><a href="">Resister</a></div>
+    </div>
+
+    <div  id="content1"></div>
+    <div  id="content2"></div>
+    <div  id="content3">
+        <a href="#content1"> go to content 1 </a>
+    </div>
+    
+</body>
+</html>
